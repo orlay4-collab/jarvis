@@ -41,11 +41,33 @@ Une question sur votre chien avant de réserver ? Écrivez-nous, nous répondons
 
 La page s'intitule aujourd'hui « Nuit insolite dans une tiny house **en famille** à Bouc-Bel-Air ». Le premier mot que lit une IA contredit le ciblage couple.
 
-1. **Nuit insolite en tiny house pour deux à Bouc-Bel-Air, chien accepté**
-2. **Tiny house éco-luxe pour deux sous les chênes, près d'Aix-en-Provence**
-3. **Escapade à deux en tiny house à Bouc-Bel-Air, votre chien est accepté**
+> **⚠️ Révision du 6 décembre 2026.** La décision sur les chiens est suspendue, voir `panel-decision.md`. **Aucun titre mentionnant le chien ne peut donc être posé aujourd'hui**, sinon on publie l'acceptation par la porte de derrière, et sur la source même que les IA lisent en premier. Les options 2 et 3 ci-dessous sont conditionnées à la décision. L'option 1 est la seule posable immédiatement, et elle ne dépend pas des animaux.
 
-L'option 1 est la plus efficace : elle garde « nuit insolite », qui porte le trafic GreenGo, remplace « en famille » par « pour deux », et place le mot « chien » dans le titre, donc dans ce qu'une IA lit en premier.
+**1. Posable maintenant, sans attendre la décision sur les chiens :**
+
+> **Nuit insolite en tiny house pour deux sous les chênes, à Bouc-Bel-Air**
+
+Elle garde « nuit insolite », qui porte le trafic GreenGo, remplace « en famille » par « pour deux », et ajoute « sous les chênes », qui est l'actif différenciant du lieu. Zéro mention d'animal, donc zéro engagement.
+
+Variante plus courte si le champ est limité : **Nuit insolite en tiny house pour deux à Bouc-Bel-Air**.
+
+**2 et 3. À ne poser que si l'acceptation des chiens est décidée :**
+
+- Nuit insolite en tiny house pour deux à Bouc-Bel-Air, chien accepté
+- Escapade à deux en tiny house près d'Aix-en-Provence, votre chien est accepté
+
+Si la décision va dans ce sens, l'option 2 devient la meilleure des trois : elle place le mot « chien » dans le titre, donc dans ce qu'une IA lit en premier.
+
+## À vérifier sur la même page, pendant la correction du titre
+
+Le titre ne suffit pas si le corps de l'annonce dit autre chose. **Chercher le mot « famille » dans toute la page** et le neutraliser partout où il apparaît, description comprise. Une IA recoupe le texte entier, pas seulement le titre.
+
+Vérifier aussi, puisque c'est la vitrine que les moteurs génératifs citent :
+
+- La capacité annoncée est bien de 2 personnes, conforme à la déclaration en mairie
+- Le massage et le bien-être sont mentionnés, c'est ce que ChatGPT restitue déjà et c'est juste
+- Les chênes centenaires et le calme figurent dans la description
+- **Ne rien écrire sur les animaux pour l'instant**, dans un sens ni dans l'autre
 
 ## Ce que ce texte ne dit pas, volontairement
 
