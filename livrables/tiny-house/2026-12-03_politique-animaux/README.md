@@ -12,6 +12,7 @@ Faire disparaître l'avertissement « chiens acceptés non confirmés » émis p
 |---|---|
 | `texte-ota-court.md` | Le texte à coller mot pour mot sur GreenGo, Airbnb, Booking et Vrbo, plus les réglages à faire sur chaque canal et trois options de titre GreenGo |
 | `faq-site.md` | La page FAQ du site, version longue, celle que les moteurs génératifs citent |
+| `panel-decision.md` | **À lire avant de publier.** Six points de vue contradictoires sur l'opportunité d'accepter les chiens, produit le 6 décembre 2026 parce que Philippe hésitait. Contient la question décisive et la recommandation révisée |
 
 ## Ordre de publication, à respecter
 
@@ -35,6 +36,13 @@ Faire disparaître l'avertissement « chiens acceptés non confirmés » émis p
 
 **Une semaine après publication**, reposer à ChatGPT la requête du 25 novembre : une tiny house à louer près d'Aix-en-Provence pour un séjour en couple avec un chien. Vérifier que l'avertissement a disparu. Si oui, la méthode est reproductible pour les autres sujets de visibilité.
 
-## État
+## État au 6 décembre 2026 : décision suspendue
 
-Textes prêts, rien n'est encore publié. Publication à faire par Philippe dans les quatre extranets et sur le site.
+Les textes d'acceptation sont prêts, **rien n'est publié, et la publication n'est plus recommandée en l'état.** Le panel du 6 décembre a fait apparaître deux choses que l'analyse du 3 décembre ratait :
+
+1. **L'argument de visibilité ne justifie pas d'accepter les chiens, seulement de trancher.** L'avertissement « chiens acceptés non confirmés » disparaît aussi bien avec un refus net qu'avec une acceptation. Ce qu'une IA pénalise, c'est l'ambiguïté
+2. **L'absence de clôture entre la tiny house et l'institut engage l'activité de Nadia**, ce n'est donc pas une décision à prendre seul
+
+**Prochaine étape, et elle est unanime dans le panel :** corriger le titre GreenGo, qui n'a rien à voir avec les chiens. Puis poser la question de la séparation physique à Nadia et l'intégrer au chantier de la tranchée du projet 5.
+
+Si la décision va vers le refus, la version refus se rédige en dix minutes sur le même modèle et se publie sur les cinq canaux.
