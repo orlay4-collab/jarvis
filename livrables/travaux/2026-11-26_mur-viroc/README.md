@@ -6,14 +6,15 @@ Projet personnel, sans rapport avec l'exploitation de la tiny house.
 
 Habiller un pan de mur du salon en panneaux Viroc gris 12 mm, autour d'un passage libre, avec fixation cachée et surépaisseur réduite.
 
-## État au 27 novembre 2026
+## État au 7 décembre 2026
 
-Phase de relevé et de recherche de poseur. Rien n'est commandé, aucun acompte versé.
+Phase de relevé et de choix du poseur. Rien n'est commandé, aucun acompte versé.
 
-- **Devis étudié** : `context/import/viroc/Devis - Viroc S01096.pdf`, Mistral Panels (Rousset), 822,26 € TTC, valable jusqu'au 24 décembre 2026
-- **Erreur trouvée** : 4 panneaux au devis, il en faut **5**. Les cinq pièces de hauteur 2485 demandent 5 174 mm de largeur de panneau, 4 panneaux n'en offrent que 5 000
-- **Cote manquante résolue** : la ligne `407 x ?` du devis est le panneau au-dessus du passage, soit **407 x 1062**
-- **Devis corrigé** : 965,04 € TTC, et environ 1 150 à 1 250 € avec les liteaux, la colle et la visserie
+- **Premier devis de pose reçu** : RT Provence (Renaud Pillard, Le Pradet), 858 € TTC, pose seule, TVA 10 %. Voir `analyse-devis-rt-provence.md`
+- **Accord de principe obtenu au téléphone le 7 décembre** : il vient relever les cotes sur place, il prend en charge l'usinage et la mise aux dimensions, Philippe achète **5 panneaux bruts**, le medium remplace les liteaux et sert aux finitions. Voir `visite-et-commande.md`
+- **Conséquence** : la responsabilité des cotes bascule sur lui, la clause « sur mesure ni repris ni échangé » devient sans objet, et la commande matière tombe à **713,86 € TTC**
+- **Devis matière** : `context/import/viroc/Devis - Viroc S01096.pdf`, Mistral Panels (Rousset), valable jusqu'au 24 décembre 2026. À refaire en **5 panneaux bruts, sans découpe**, soit 713,86 € TTC
+- **Budget à ce stade** : **1 571,86 € TTC**, hors transport, hors plinthe, et le devis de pose va encore bouger
 
 ## Données du mur
 
@@ -29,31 +30,38 @@ Phase de relevé et de recherche de poseur. Rien n'est commandé, aucun acompte 
 
 ## Décisions prises
 
-- **Calepinage** : 1 panneau de 1160 à gauche, puis **4 panneaux égaux de ~1004** à droite, au lieu des 3 x 1250 + une baguette de 260 du devis. Même quantité, même nombre de coupes, pas de chute visible en bout de mur
-- **Fixation** : liteaux 20x40 entraxe 500 + collage MS polymère. **32 mm de surépaisseur** au lieu de 62 avec des tasseaux 50x50. Le collage direct au mur est écarté, le support est trop irrégulier
-- **Joint creux volontaire de 10 à 15 mm sur tout le pourtour**, fond peint en noir mat. Rien ne touche rien, aucune coupe sur place, l'irrégularité du mur passe derrière les panneaux
-- **Plinthe** en bas pour absorber le jeu variable, les panneaux étant plaqués en haut
+- **Relevé, usinage et découpe assurés par le poseur.** Commande de panneaux **bruts**, aucune cote ne part sur un bon de commande
+- **Ossature en medium** calé, proposée par le poseur à la place des liteaux bois, avec réservation pour le passage des câbles. Le medium sert aussi aux finitions
+- **Calepinage** : laissé au poseur. La piste étudiée reste 1 panneau de 1160 à gauche puis 4 panneaux égaux de ~1004 à droite
+- **Surépaisseur finie visée : 32 mm maximum.** Le collage direct au mur est écarté, le support est trop irrégulier
+- **Joint creux volontaire de 10 à 15 mm sur tout le pourtour**, fond peint en noir mat. Rien ne touche rien, l'irrégularité du mur passe derrière les panneaux
+- **Plinthe** en bas pour absorber le jeu variable, les panneaux étant plaqués en haut. Modèle choisi sur place avec le poseur
 
 ## Décisions en attente
 
-- Chambranle déposé ou conservé. Recommandation : déposé, avec retour du Viroc dans le tableau (bandes de 32 mm prises dans les chutes)
+- Chambranle déposé ou conservé
+- **Retours de tableau en medium peint ou en Viroc.** Le poseur annonce du medium, ce qui change le rendu : cadre rapporté au lieu d'un bloc monolithique. À trancher devant le mur
 - Convecteur conservé ou remplacé
 - Prise haute déplacée ou non, elle est à 7 cm du chambranle
+- Qui réalise le travail électrique, et sous quelle assurance
 
 ## Fichiers
 
 | Fichier | Rôle |
 |---|---|
-| `fiche-releve-mur.html` | **Fiche de relevé à imprimer**, à remplir au crayon devant le mur. Ouvrir dans un navigateur puis imprimer en A4 |
-| `appel-mistral-panels.md` | **Fiche d'appel** pour Baptiste Rey : erreur de quantité, cote manquante, calepinage proposé, points à obtenir par écrit |
-| `demande-devis-artisans.md` | **Demande de devis** prête à envoyer, plus annexe technique et grille de comparaison des retours |
+| `visite-et-commande.md` | **À jour, le document de travail.** Checklist de la visite de Renaud Pillard, puis cahier des charges de la commande Mistral |
+| `analyse-devis-rt-provence.md` | Analyse du devis RT Provence : vérification de l'entreprise au registre, incohérences, chiffrage comparé. Toujours valable |
+| `appel-rt-provence.md` | Fiche d'appel du 7 décembre. **Appel passé**, conservée pour la partie négociation et les points non encore réglés |
+| `appel-mistral-panels.md` | **Largement périmé.** L'erreur du 5e panneau, la cote `407 x ?` et le calepinage n'ont plus d'objet depuis le passage aux panneaux bruts. Restent valables : le même lot et le transport |
+| `fiche-releve-mur.html` | **Hors chemin critique.** Le relevé est fait par le poseur. À garder seulement pour contrôler ses cotes après coup |
+| `demande-devis-artisans.md` | En réserve, si l'ami menuisier ne répond pas ou pour obtenir un troisième devis |
 
 ## Poseurs en cours
 
 | Piste | Source | État |
 |---|---|---|
 | **Ami menuisier**, ancien compagnon | contact direct de Philippe | photos et contraintes transmises, **réponse en attente** |
-| **Ouvrier recommandé** | Baptiste Rey, Mistral Panels | photos et vidéos transmises, **d'accord sur le principe mais indisponible tout décembre** |
+| **RT Provence**, Renaud Pillard, Le Pradet (83) | Baptiste Rey, Mistral Panels | **devis S00261 reçu le 6 décembre, 858 € TTC**, 2 jours, délai avant Noël incertain. Entreprise vérifiée au registre, active, sans salarié |
 
 À vérifier avant de retenir l'un ou l'autre :
 
@@ -64,14 +72,17 @@ Phase de relevé et de recherche de poseur. Rien n'est commandé, aucun acompte 
 
 ## Prochaine étape
 
-Relevé complet avec un laser croix, puis calepinage à l'échelle, liste de découpe corrigée et mail de retour à Mistral Panels.
+**Fixer la date de visite de Renaud Pillard**, puis dans cet ordre : visite et relevé, devis corrigé, commande des panneaux bruts, pose.
 
-**Le calendrier se décale sur janvier.** L'ouvrier n'est libre qu'après décembre, ce qui laisse le temps du relevé mais fait tomber la pose après l'échéance du devis matière du 24 décembre. Demander à Baptiste Rey une réédition aux mêmes conditions plutôt que de commander en décembre pour tenir une date.
+Rien n'est commandé chez Mistral avant que la visite ait eu lieu. Le devis matière S01096 expire le **24 décembre 2026**, il faut en demander la réédition plutôt que de commander en décembre pour tenir une date.
 
-## Points de vigilance du devis
+Et ne pas valider le devis de pose avant le retour de l'ami menuisier, pour garder un point de comparaison.
 
-- **Produits sur mesure ni repris ni échangés** (art. 7.4 et 11.3 des CGV). Aucune cote approximative ne doit partir
-- **Acompte de 50 % du TTC**, rien n'est lancé avant encaissement
+## Points de vigilance, CGV Mistral
+
+- ~~Produits sur mesure ni repris ni échangés~~ : **sans objet** depuis le passage aux panneaux bruts, qui sont un produit de catalogue
+- **Acompte de 50 % du TTC** (art. 4.1), rien n'est lancé avant encaissement
+- **Enlèvement sous 15 jours** (art. 5.2), puis frais de stockage dont le montant est laissé en blanc au contrat. Ne pas commander avant d'avoir une date de chantier
 - **48 h** pour signaler toute non-conformité, par écrit avec photos
 - **La variation de teinte entre lots n'est pas un défaut** contractuellement. Exiger par écrit des panneaux du même lot de fabrication
 - Prix **départ Rousset**, hors transport et déchargement. 5 panneaux de 63 kg, soit 315 kg
