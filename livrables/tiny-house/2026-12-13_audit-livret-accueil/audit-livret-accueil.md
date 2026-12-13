@@ -166,11 +166,14 @@ Corrections appliquées sur la page publiée :
 - ✅ **Tirets longs** : les huit remplacés par des virgules
 - ✅ **Constat 7, le lit** : clos. Philippe confirme **160×200**, le livret était juste. Le 140×200 évoqué le 13 décembre était un autre lit
 
+- ✅ **10, section éco** : nouvelle section « 🌿 Notre démarche éco » après le bloc du jardin, quatre points, les chênes comme choix d'implantation, la sobriété du petit volume, le tri et la poule, le local à pied. **Écrite uniquement sur du vérifiable**, la fiche GreenGo n'ayant pas pu être relue (HTTP 429). Cinquième point ajouté le 13 décembre après confirmation de Philippe : **les produits d'entretien et les produits de douche sont écolabellisés**. Trois renforts restent à vérifier : fournisseur d'électricité, eau, textiles
+
+**Deux points volontairement absents de la section**, parce qu'ils se retournent : la **pelouse synthétique**, qui économise l'arrosage mais reste du plastique pétrosourcé aux yeux d'un voyageur éco-exigeant, et les **capsules Nespresso**, le point le plus attaquable du logement. Une cafetière à filtre ou une italienne en option réglerait le second pour une vingtaine d'euros
+
 Restent ouverts :
 
 - **5, passage en privé** de la page, à faire depuis l'interface Claude
 - **6, changement du mot de passe Wi-Fi**, sans toucher au nom du réseau
 - **8 bis, caution** : vérifier si une caution est réellement détenue, et sur quels canaux, avant de laisser la clause des 150 €
 - **9, débit Wi-Fi** : confronter « Wifi 7 ultra-rapide » aux mesures
-- **10, section éco** à rédiger
 - **Déclaration en mairie** à passer à 3 personnes, ou à vérifier
