@@ -161,7 +161,7 @@ Corrections appliquées sur la page publiée :
 - ✅ **2, mot de passe Wi-Fi** retiré de la page, remplacé par « Mot de passe transmis avec le code d'arrivée ». Le nom du réseau reste affiché, il n'ouvre rien sans le mot de passe
 - ✅ **3, ménage** : « Votre Tiny House vous attend impeccable à l'arrivée, ménage professionnel assuré avant chaque séjour. » Plus aucune affirmation tarifaire
 - ✅ **4, capacité** : « Le logement est prévu pour 2 personnes. Un bébé ou un enfant en bas âge peut être accueilli en plus : lit parapluie fourni sur demande : merci de nous le signaler à la réservation. Aucune personne supplémentaire ne peut passer la nuit. » Philippe a tranché pour l'accueil du bébé et de l'enfant en bas âge, et a confirmé que le lit parapluie existe. **La déclaration en mairie, toujours à 2 personnes, reste à traiter.**
-- ✅ **7, demande d'avis** : « un avis sur la plateforme où vous avez réservé »
+- ✅ **7, demande d'avis** : d'abord neutralisée en « un avis sur la plateforme où vous avez réservé », puis **ciblée le 13 décembre, une fois connue la diffusion réelle du livret** : « un avis sur GreenGo, ou sur notre fiche Google si vous êtes passés par notre site ». Le livret ne partant qu'à ces deux canaux, la demande peut viser précisément les deux vitrines les plus faibles en avis, GreenGo à deux avis et la fiche Google, toutes deux lues par les moteurs génératifs. Le constat 5 de l'audit était donc juste sur le fond mais trop prudent dans sa correction
 - ✅ **8, bain nordique** : reformulé au conditionnel, « Un bain nordique viendrait, nous l'espérons, prolonger la détente à la nuit tombée, sous les étoiles de Provence. Rien n'est encore installé, c'est un projet qui nous tient à cœur. » Le titre de la section devient « Terrasse & plancha », il ne promet plus l'équipement
 - ✅ **Tirets longs** : les huit remplacés par des virgules
 - ✅ **Constat 7, le lit** : clos. Philippe confirme **160×200**, le livret était juste. Le 140×200 évoqué le 13 décembre était un autre lit
@@ -172,8 +172,8 @@ Corrections appliquées sur la page publiée :
 
 Restent ouverts :
 
-- **5, passage en privé** de la page, à faire depuis l'interface Claude
+- **5, passage en privé** de la page, à faire depuis l'interface Claude. **Portée réduite, précisée le 13 décembre : le livret n'est diffusé que sur GreenGo et le site direct.** Airbnb, Booking et Vrbo ne le reçoivent pas, leurs voyageurs ayant déjà l'information dans les outils de la plateforme. Le lien circule donc moins que ce que l'audit supposait, mais il circule quand même, et une page publique survit au séjour
 - **6, changement du mot de passe Wi-Fi**, sans toucher au nom du réseau
 - **8 bis, caution** : vérifier si une caution est réellement détenue, et sur quels canaux, avant de laisser la clause des 150 €
-- **9, débit Wi-Fi** : confronter « Wifi 7 ultra-rapide » aux mesures
+- **9, débit Wi-Fi, partiellement traité le 13 décembre.** Mesures faites depuis le Mac, pas depuis la tiny house : **308 puis 195 Mbit/s en réception, 147 Mbit/s en émission**, latence de base 24 ms, réactivité moyenne, signal à -55 dBm sur le canal 40 en 5 GHz. **La box est une Freebox v9 (Ultra), `fbxgw9-r1`, qui fait bien du Wi-Fi 7**, donc la norme annoncée au livret est exacte. Deux réserves demeurent : le Mac lui-même négocie à 867 Mbit/s, soit du Wi-Fi 5, et un voyageur n'aura du Wi-Fi 7 que s'il a un appareil Wi-Fi 7, encore rare ; et **le test n'a pas été fait dans la tiny house**, qui est précisément l'endroit où le relevé du 6 décembre documentait la couverture la plus faible. **C'est « ultra-rapide » qui reste à valider, pas « Wifi 7 ». À refaire sur place.**
 - **Déclaration en mairie** à passer à 3 personnes, ou à vérifier
