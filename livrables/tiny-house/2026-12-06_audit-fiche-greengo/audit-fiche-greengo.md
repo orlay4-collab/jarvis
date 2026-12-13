@@ -20,9 +20,26 @@ Le titre « Nuit insolite dans une tiny house **en famille** à Bouc-Bel-Air »,
 
 **Mais le rattachement à ce gabarit vient du tag « En famille » de la fiche, lui parfaitement éditable.** Le décocher fait sortir du gabarit famille. Il existe une variante en amoureux dans la même série de pages.
 
-Même incohérence dans Infos pratiques : **« Adapté aux bébés »**, sur un logement déclaré en mairie pour 2 personnes maximum.
+**Action : décocher « En famille ». Priorité 2.**
 
-**Action : décocher les deux. Priorité 2.**
+### Correction du 13 décembre 2026 sur « Adapté aux bébés »
+
+**Cet audit recommandait aussi de décocher « Adapté aux bébés ». C'était une erreur, et Philippe l'a relevée.**
+
+Les deux cases ne sont pas de même nature et ne vivent pas au même endroit de l'extranet :
+
+| | « En famille » | « Adapté aux bébés » |
+|---|---|---|
+| Où | Bloc **Expériences**, page publique | Page **Équipements et services** |
+| Ce que c'est | Un **tag de positionnement**, il raconte à qui s'adresse le logement | Un **filtre d'équipement**, il répond à « le logement a-t-il ce qu'il faut » |
+| Ce qu'il produit | Le rattachement au gabarit `/cadeau/...en-famille...`, et une vitrine floue pour les IA | Une présence dans les résultats filtrés par des voyageurs qui cherchent précisément cela |
+| Est-ce vrai | Non, le ciblage est couple | **Oui.** Lit parapluie fourni à la demande, et des voyageurs avec bébé sont déjà venus |
+
+Décocher le filtre revient à **se retirer d'une recherche très demandée sans rien gagner en positionnement**, puisque c'est le tag, pas le filtre, qui fabrique le titre contradictoire. Et cela contredirait la décision du 9 novembre 2026 : les familles sont acceptées, simplement elles ne sont pas la cible de communication.
+
+**Donc : « Adapté aux bébés » reste sur oui, lit parapluie compris.** Le tag part, le filtre reste.
+
+**Réserve à lever séparément :** le logement est déclaré en mairie pour 2 personnes. Le dernier séjour avec enfant, c'était 2 adultes et 1 bébé, le plus grand ayant dormi dans le lit de 140x200 de ses parents. Passer la déclaration à 3 ne coûte que la 4e étoile du classement, et une seule étoile suffit pour l'abattement de 50 %. À trancher avec le dossier de classement, pas ici.
 
 ## 3. Les tags se contredisent entre eux
 
@@ -71,7 +88,7 @@ Le prénom **Philippe apparaît en minuscule** à trois endroits, « Nadia et ph
 ## Ordre d'exécution recommandé
 
 1. Décocher **Pas cher**
-2. Décocher **En famille** et **Adapté aux bébés**
+2. Décocher **En famille** seul. **Garder « Adapté aux bébés » sur oui**, voir la correction du 13 décembre
 3. Arbitrer **Yoga** et **Télétravail**, puis aligner le jeu de tags
 4. Ouvrir l'**arrivée** à 16h ou 17h
 5. Vérifier dans Smoobu la **majoration du canal GreenGo** et le **ménage offert**
