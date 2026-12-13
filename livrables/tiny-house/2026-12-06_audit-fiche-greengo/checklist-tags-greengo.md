@@ -1,84 +1,73 @@
 # Nettoyage des tags GreenGo, feuille d'exécution
 
-**13 décembre 2026.** À suivre extranet GreenGo ouvert. Issu de l'audit du 6 décembre, corrigé le 13.
+**Version du 13 décembre 2026, deuxième rédaction.** La première version de cette feuille, écrite le matin même, listait cinq clics. **Deux d'entre eux n'existent pas.** Philippe a relevé les deux erreurs, elles sont corrigées ici et dans l'audit.
 
-**Je n'ai pas accès à ton extranet GreenGo**, aucun outil de cette session ne peut s'y connecter. Les clics restent à faire à la main, cette feuille est faite pour être suivie ligne par ligne.
+**Je n'ai pas accès à ton extranet GreenGo**, aucun outil de cette session ne s'y connecte. Les clics restent à faire à la main.
 
 ---
 
-## Avant de commencer, la règle qui gouverne tout
+## Ce qui a sauté, et pourquoi
 
-GreenGo mélange deux choses qui n'ont rien à voir, et c'est de là que vient la confusion.
+### « Pas cher » : il n'y a rien à décocher
 
-| | Tags de positionnement | Filtres d'équipement |
+Ce n'est pas un tag que tu as coché, c'est GreenGo qui te range dans cette catégorie. Vérification faite, la plateforme exploite une famille entière de pages de listing générées automatiquement, `/sejours/logement-insolite-pas-cher`, `/sejours/gite-pas-cher`, `/sejours/vacances-pas-cher-rhone-alpes` et une quinzaine d'autres. **C'est le même mécanisme que la page `/cadeau/...` qui fabrique le titre « en famille ».**
+
+Le rattachement est calculé sur le prix affiché. Sur ces pages, les hébergements listés tournent autour de 82 € la nuit, la fiche est à 80 €.
+
+**Donc :**
+
+- Aucun clic ne fait partir cet ancrage
+- **Il part quand le prix monte**, et c'est un argument de plus pour la trajectoire tarifaire. Tant que la fiche est à 80 €, la source que lisent les IA te classe dans l'économique
+- La seule prise immédiate est un message au support, `bonjour@greengo.voyage`
+
+### « En famille » : tu le gardes, et l'argument est juste
+
+> « Un couple et un enfant ou un bébé se considère, et à bon escient, comme une famille. »
+
+C'est vrai, et c'est exactement le cas de figure déjà accueilli : 2 adultes et 1 bébé. Le segment famille ne se réduit pas à la tribu de six, le tag décrit une réalité, il reste.
+
+Ce que ça déplace : le titre du gabarit reste, il faut faire avec. La prise utile n'est plus la case mais **la prose**, que tu contrôles. La description dit déjà « escapade romantique » et ne contient pas le mot famille. C'est elle que les IA exploitent bien, le reste étant des listes d'attributs qu'elles exploitent mal.
+
+---
+
+## L'erreur de méthode derrière les deux
+
+Tu m'avais dit le 6 décembre que **la page Équipements et services est la seule où tu peux changer les propriétés du logement**. Les tags du bloc Expériences n'y sont pas. J'ai quand même écrit « décocher » cinq fois, contre ta propre information.
+
+**Rien ne permet d'affirmer que ces tags sont éditables par l'hôte.** Aucune documentation publique ne dit comment on les modifie. Tant que le support n'a pas répondu, toute instruction de décochage dans ces fichiers est une hypothèse, pas une action.
+
+---
+
+## Ce qui reste réellement actionnable
+
+| # | Action | Où |
 |---|---|---|
-| Où | Bloc **Expériences** / Caractéristiques / Points forts | Page **Équipements et services** |
-| Question posée | À qui s'adresse ce logement | Le logement a-t-il cet équipement |
-| Qui les lit | Les IA, et le gabarit de page qui fabrique le titre | Les voyageurs qui filtrent une recherche |
-| Doctrine | **À nettoyer sans pitié**, ils doivent dire une seule chose | **À laisser au complet**, tout ce qui est vrai reste coché |
+| 1 | **Ouvrir l'arrivée à 16h ou 17h** | GreenGo, et c'est dans tes mains |
+| 2 | Vérifier la **majoration de canal ≈ +12 %** et le **ménage offert** | Smoobu |
+| 3 | **Écrire au support GreenGo** | `bonjour@greengo.voyage` |
+| 4 | Corriger la **minuscule** du prénom, « Nadia et philippe », trois endroits | GreenGo |
+| 5 | Arbitrer **Yoga** et **Télétravail**, si c'est possible | Dépend de la réponse du support |
 
-Autrement dit : on resserre le discours, on n'ampute jamais l'équipement. Refuser un filtre vrai, c'est se retirer d'une recherche sans rien gagner.
+**L'arrivée devient la priorité 1.** Fenêtre de deux heures entre 18h et 20h, rien avant. En décembre le voyageur arrive de nuit et ne voit ni les chênes, ni la terrasse, ni le cadre, c'est-à-dire tout ce qu'il a payé. Ouvrir à 16h ne coûte rien.
 
----
+### Les deux questions à poser au support
 
-## Les clics, dans l'ordre
-
-### 1. Décocher « Pas cher »
-
-Bloc Expériences. **C'est le clic le plus rentable de la liste.**
-
-La fiche GreenGo est le premier lien que ChatGPT propose pour La Parenthèse. Elle revendique aujourd'hui le segment économique, alors que la trajectoire vise 125 € en juin 2027 et que le comp set couple à moins de 1,5 km se tient entre 173 et 268 €. Personne n'a imposé cet ancrage, il est coché, et il se décoche en trois secondes.
-
-Note au passage : sur les deux avis GreenGo, le seul sous-score imparfait est Qualité-Prix à 4,5. Deux avis ne prouvent rien, mais c'est précisément le critère du prix.
-
-### 2. Décocher « En famille »
-
-Bloc Expériences, juste après Cocooning.
-
-C'est ce tag, et lui seul, qui rattache la fiche au gabarit `greengo.voyage/cadeau/nuit-insolite-tiny-house-en-famille-a-bouc-bel-air`. Le titre de cette page n'est pas éditable, GreenGo le fabrique en combinant type de logement, type de voyage et ville. Le tag part, le rattachement part. Il existe une variante en amoureux dans la même série.
-
-### 3. Ne toucher à rien sur la page Équipements et services
-
-En particulier **« Adapté aux bébés » reste sur oui**, lit parapluie compris.
-
-Le lit parapluie existe et il est fourni à la demande. Des voyageurs avec bébé sont déjà venus. Et la décision du 9 novembre tient toujours : les familles sont acceptées, elles ne sont simplement pas la cible de communication. Accepter sans mettre en avant, c'est exactement ce que permet la distinction tag / filtre.
-
-### 4. Arbitrer deux tags, puis t'arrêter
-
-| Tag | La question |
-|---|---|
-| **Yoga** | Proposes-tu réellement du yoga, ou est-ce un tag d'ambiance coché un jour ? Si rien n'est proposé, il part |
-| **Télétravail** | L'angle nomade est délibérément réservé à Booking. Veux-tu qu'il apparaisse aussi sur la vitrine couple que lisent les IA ? |
-
-Je ne tranche pas à ta place, les deux réponses dépendent de faits que tu es seul à connaître.
-
-### 5. Corriger la minuscule du prénom
-
-« Nadia et philippe », à trois endroits. Dix secondes, et c'est une vitrine éco-luxe.
+1. Quels tags du bloc Expériences un hôte peut-il modifier lui-même, et depuis quelle page ?
+2. Comment une fiche sort-elle des pages de listing `/sejours/...-pas-cher` ? Est-ce un seuil de prix, et lequel ?
 
 ---
 
-## Le jeu de tags visé
+## Ce qu'on ne touche pas
 
-Après les clics 1, 2 et 4 :
-
-> Romantique · Charme · Cocooning · En pleine nature · Détente · Relaxation · Authentique · Évasion · À la campagne
-
-Neuf tags qui disent **une seule chose**. Un humain sait trier une liste contradictoire, une IA la synthétise et en sort une description floue. C'est l'explication la plus probable du fait que ChatGPT décrive bien le logement mais hésite sur ses conditions.
-
----
-
-## Ce qu'on ne fait pas aujourd'hui
-
-- **Rien sur les animaux.** La décision est suspendue au point de clôture avec l'institut. Ni case, ni phrase, dans aucun sens
-- **Rien sur la description.** Elle est bonne, elle dit « escapade romantique » et ne contient pas le mot famille. Sa réécriture, pour y intégrer le bien-être, vient après la décision animaux
-- **Rien sur le titre.** Il n'est pas éditable, le clic 2 est la seule prise dessus
+- **« Adapté aux bébés » reste sur oui**, lit parapluie compris. C'est un filtre d'équipement, pas un tag de positionnement, et il est vrai
+- **Rien sur les animaux.** Décision suspendue au point de clôture avec l'institut. Ni case, ni phrase, dans aucun sens
+- **Rien sur la description** avant la décision animaux
+- **Rien sur le titre**, il n'est pas éditable et le tag qui le produit est gardé volontairement
 
 ---
 
-## À vérifier dans Smoobu, pas dans GreenGo
+## La seule incohérence qui subsiste
 
-Deux anomalies relevées le 6 décembre, toujours ouvertes :
+Revendiquer le séjour en famille sur un logement **déclaré en mairie pour 2 personnes**. Elle ne se règle ni par un tag ni par une phrase, elle se règle en passant la déclaration à 3, ce qui ne coûte que la 4e étoile du classement. Et une seule étoile suffit pour l'abattement de 50 %.
 
-1. La fiche annonce « à partir de 80 € / nuit » alors que le prix de base paramétré est sensiblement inférieur. Il existe donc une **majoration de canal GreenGo d'environ +12 %** qui ne figure nulle part. À relever ligne par ligne dans le calendrier de tarification
-2. **Le ménage est offert sur GreenGo** alors qu'il est facturé sur Airbnb et vient d'être ajouté sur Booking. Combiné au tag « Pas cher », cela fait de GreenGo le canal le moins rentable au net
+À traiter dans le dossier de classement, avec la réserve déjà connue sur la taxe de séjour au forfait.

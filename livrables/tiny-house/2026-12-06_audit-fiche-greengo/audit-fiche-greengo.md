@@ -6,21 +6,42 @@
 
 ---
 
-## 1. « Pas cher » est un tag actif de la fiche
+## 1. « Pas cher » : l'ancrage économique est réel, mais il vient de GreenGo
 
 Le bloc Expériences porte : Évasion, À la campagne, Romantique, Détente, Yoga, **Pas cher**, Authentique, Charme, Cocooning, **En famille**, Romantique, En pleine nature, Relaxation, Télétravail.
 
-**La vitrine que lisent les IA revendique le segment économique**, alors que la stratégie arrêtée le 4 novembre vise 125 € en juin 2027 et que le comp set couple à moins de 1,5 km se situe entre 173 et 268 €. Personne n'impose cet ancrage, il est coché.
+**La vitrine que lisent les IA revendique le segment économique**, alors que la stratégie arrêtée le 4 novembre vise 125 € en juin 2027 et que le comp set couple à moins de 1,5 km se situe entre 173 et 268 €.
 
-**Action : décocher. Priorité 1.**
+### ❌ Correction du 13 décembre 2026 : ce n'est pas un tag, et il n'y a rien à décocher
+
+**Philippe : « le tag Pas cher n'est pas de moi mais du site lui-même qui m'a mis dans cette catégorie ».** Vérification faite, il a raison, et la phrase « personne n'impose cet ancrage, il est coché » était fausse.
+
+GreenGo exploite une famille de pages de listing générées automatiquement, `greengo.voyage/sejours/logement-insolite-pas-cher`, `/sejours/gite-pas-cher`, `/sejours/vacances-pas-cher-rhone-alpes` et une quinzaine d'autres. **C'est exactement le même mécanisme que la page `/cadeau/...` qui fabrique le titre « en famille ».** Le rattachement est calculé par la plateforme à partir du prix affiché, pas coché par l'hôte. Sur ces pages, les hébergements listés s'affichent autour de 82 € la nuit, La Parenthèse est à 80 €.
+
+**Conséquences, et elles sont plus lourdes que l'action que je recommandais :**
+
+1. **Il n'y a aucun clic à faire.** L'ancrage économique ne part pas en décochant quoi que ce soit
+2. **Il part quand le prix monte.** C'est un argument de plus pour la trajectoire tarifaire, et une mesure de l'enjeu : tant que la fiche est à 80 €, la source que lisent les IA la classe dans l'économique
+3. **Seul GreenGo peut le retirer avant.** Un message au support, `bonjour@greengo.voyage`, est la seule prise directe
+4. **Cette correction fragilise la prémisse de tout l'audit.** Dès le 6 décembre, Philippe avait indiqué que la page Équipements et services est la seule où il peut changer les propriétés du logement. Les tags du bloc Expériences n'y figurent pas. **Rien ne permet d'affirmer qu'ils sont éditables**, et la recherche publique ne documente nulle part comment un hôte les modifie. Tout ce qui est écrit « décocher » dans cet audit est à considérer comme non vérifié tant que la question n'est pas posée au support
 
 ## 2. « En famille » est le tag qui produit le titre contradictoire
 
 Le titre « Nuit insolite dans une tiny house **en famille** à Bouc-Bel-Air », relevé le 25 novembre, appartient à une page de gabarit GreenGo, `greengo.voyage/cadeau/nuit-insolite-tiny-house-en-famille-a-bouc-bel-air`. Ce titre **n'est pas éditable**, GreenGo le génère par combinaison type de logement, type de voyage et ville.
 
-**Mais le rattachement à ce gabarit vient du tag « En famille » de la fiche, lui parfaitement éditable.** Le décocher fait sortir du gabarit famille. Il existe une variante en amoureux dans la même série de pages.
+Le rattachement à ce gabarit vient du tag « En famille ». Il existe une variante en amoureux dans la même série de pages.
 
-**Action : décocher « En famille ». Priorité 2.**
+### ✅ Décision de Philippe du 13 décembre 2026 : le tag reste
+
+**« En famille je le garde, car un couple et un enfant ou un bébé se considère, et à bon escient, comme une famille. »**
+
+L'argument est juste et je ne le discute pas. Un couple avec un bébé est une famille, c'est même le cas de figure déjà accueilli, et le segment ne se réduit pas à la tribu de six. Le tag décrit une réalité.
+
+**Ce que cette décision change dans l'audit :**
+
+- Le titre « en famille » du gabarit **reste**, il faut donc faire avec et non contre. La prise se déplace sur ce que Philippe contrôle vraiment : **la prose**. La description dit déjà « escapade romantique » et ne contient pas le mot famille. C'est elle que les IA exploitent bien, le reste étant des listes d'attributs qu'elles exploitent mal, cf. section 4
+- **À vérifier :** la fiche est-elle aussi rattachée au gabarit en amoureux de la même série ? Si oui, le problème du 25 novembre n'était pas l'existence de la page famille mais son classement devant les autres, ce qui est une question de référencement et non de case à cocher
+- **La seule vraie exposition reste la capacité.** Revendiquer publiquement le séjour en famille sur un logement déclaré en mairie pour 2 personnes est l'incohérence qui subsiste, et elle ne se règle ni par un tag ni par une phrase. Elle se règle en passant la déclaration à 3, ce qui ne coûte que la 4e étoile du classement. À traiter dans le dossier de classement
 
 ### Correction du 13 décembre 2026 sur « Adapté aux bébés »
 
@@ -87,12 +108,15 @@ Le prénom **Philippe apparaît en minuscule** à trois endroits, « Nadia et ph
 
 ## Ordre d'exécution recommandé
 
-1. Décocher **Pas cher**
-2. Décocher **En famille** seul. **Garder « Adapté aux bébés » sur oui**, voir la correction du 13 décembre
-3. Arbitrer **Yoga** et **Télétravail**, puis aligner le jeu de tags
-4. Ouvrir l'**arrivée** à 16h ou 17h
-5. Vérifier dans Smoobu la **majoration du canal GreenGo** et le **ménage offert**
-6. Corriger la **minuscule** du prénom
-7. Réécrire la **description** en y intégrant le bien-être. Le moins urgent, et à faire après la décision sur les animaux, qui est suspendue
+**Révisé le 13 décembre 2026.** Les deux premières lignes de la version du 6 décembre ont sauté : « Pas cher » n'est pas décochable et « En famille » est gardé volontairement. Ce qui reste est ce qui est réellement actionnable.
 
-**Rien dans cette liste ne dépend de la décision sur les chiens**, sauf le point 7.
+1. Ouvrir l'**arrivée** à 16h ou 17h. Devient la priorité 1 par défaut, et c'était déjà la restriction la plus coûteuse
+2. Vérifier dans Smoobu la **majoration du canal GreenGo** et le **ménage offert**
+3. Écrire au support `bonjour@greengo.voyage` : quels tags l'hôte peut-il modifier, et comment sortir des pages `/sejours/...-pas-cher`
+4. Corriger la **minuscule** du prénom
+5. Arbitrer **Yoga** et **Télétravail**, si tant est qu'ils soient éditables, réponse attendue du support
+6. Réécrire la **description** en y intégrant le bien-être. Le moins urgent, et à faire après la décision sur les animaux, qui est suspendue
+
+**Rien dans cette liste ne dépend de la décision sur les chiens**, sauf le point 6.
+
+**Ce qui ne change pas :** « Adapté aux bébés » reste sur oui, lit parapluie compris.
