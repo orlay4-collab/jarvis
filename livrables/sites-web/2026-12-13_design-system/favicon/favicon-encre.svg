@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="La Parenthèse Bel-Air">
+  <title>La Parenthèse Bel-Air</title>
+  <rect width="64" height="64" fill="#303636"/>
+  <g fill="none" stroke="#D4967D" stroke-width="7.5" stroke-linecap="round">
+    <path d="M25 12 Q14 32 25 52"/>
+    <path d="M39 12 Q50 32 39 52"/>
+  </g>
+</svg>

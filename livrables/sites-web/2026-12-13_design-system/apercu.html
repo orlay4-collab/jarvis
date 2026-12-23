@@ -1,0 +1,440 @@
+<title>Charte La Parenthèse Bel-Air</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --sable:#E5E3DC; --blanc:#FFFFFF; --encre:#303636;
+    --vert:#495A58; --terra:#D4967D; --terra-profond:#995033;
+    --terra-survol:#7B4029;
+    --valide:#3D6B52; --alerte:#A32E2E;
+
+    --fond:#E5E3DC;
+    --surface:#FFFFFF;
+    --surface-2:#F2F1EC;
+    --texte:#303636;
+    --texte-2:#5B6462;
+    --filet:#C9C6BD;
+    --filet-leger:#DCD9D1;
+    --lien:#995033;
+    --structure:#495A58;
+    --deco:#D4967D;
+    --ok:#3D6B52;
+    --ko:#A32E2E;
+
+    --titre:"Marcellus",Georgia,"Times New Roman",serif;
+    --corps:"PT Serif",Georgia,"Times New Roman",serif;
+    --utile:"Alegreya Sans",-apple-system,"Segoe UI",sans-serif;
+    --mesure:65ch;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --fond:#1C2120; --surface:#262C2B; --surface-2:#2F3634;
+      --texte:#E5E3DC; --texte-2:#A8ADAA;
+      --filet:#424A48; --filet-leger:#343B3A;
+      --lien:#DFA07B; --structure:#8FA6A2; --deco:#D4967D;
+      --ok:#7FB08F; --ko:#E08585;
+    }
+  }
+  :root[data-theme="dark"]{
+    --fond:#1C2120; --surface:#262C2B; --surface-2:#2F3634;
+    --texte:#E5E3DC; --texte-2:#A8ADAA;
+    --filet:#424A48; --filet-leger:#343B3A;
+    --lien:#DFA07B; --structure:#8FA6A2; --deco:#D4967D;
+    --ok:#7FB08F; --ko:#E08585;
+  }
+
+  body{
+    background:var(--fond); color:var(--texte);
+    font-family:var(--corps); font-size:16px; line-height:1.5;
+    margin:0; padding:0;
+  }
+  .page{max-width:1040px;margin:0 auto;padding:40px 24px 96px}
+  .prose{max-width:var(--mesure)}
+
+  h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.2;letter-spacing:-.02em;text-wrap:balance;margin:0}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem)}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+  h3{font-size:1.25rem}
+  p{margin:0}
+
+  .eyebrow{
+    font-family:var(--utile);font-size:.75rem;font-weight:700;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--structure);
+  }
+
+  /* ---- en-tête ---- */
+  .head{display:flex;flex-direction:column;gap:14px;padding-bottom:28px;border-bottom:1px solid var(--filet)}
+  .head p{color:var(--texte-2);max-width:var(--mesure)}
+  .source{
+    font-family:var(--utile);font-size:.85rem;color:var(--texte-2);
+    display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:4px;
+  }
+  .source b{color:var(--texte);font-weight:500}
+
+  section{margin-top:56px;display:flex;flex-direction:column;gap:18px}
+  .sect-head{display:flex;flex-direction:column;gap:8px}
+  .sect-head p{color:var(--texte-2);max-width:var(--mesure)}
+
+  /* ---- nuancier ---- */
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:14px}
+  .sw{background:var(--surface);border:1px solid var(--filet-leger);display:flex;flex-direction:column}
+  .sw .chip{height:76px;border-bottom:1px solid var(--filet-leger)}
+  .sw .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:3px}
+  .sw .nom{font-family:var(--titre);font-size:1.05rem}
+  .sw .val{font-family:var(--utile);font-size:.82rem;color:var(--texte-2);font-variant-numeric:tabular-nums}
+  .sw .role{font-family:var(--utile);font-size:.8rem;color:var(--texte-2);margin-top:5px;line-height:1.35}
+  .sw.restreint{border-color:var(--ko)}
+  .sw.restreint .role{color:var(--ko)}
+
+  /* ---- tableaux ---- */
+  .tw{overflow-x:auto;border:1px solid var(--filet-leger);background:var(--surface)}
+  table{border-collapse:collapse;width:100%;font-family:var(--utile);font-size:.9rem}
+  caption{
+    text-align:left;padding:13px 15px;font-family:var(--utile);font-size:.78rem;
+    font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--structure);
+    border-bottom:1px solid var(--filet-leger);
+  }
+  th{
+    text-align:left;font-weight:700;font-size:.78rem;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--texte-2);padding:10px 15px;
+    border-bottom:1px solid var(--filet);
+  }
+  td{padding:11px 15px;border-bottom:1px solid var(--filet-leger);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:500}
+  th.num,td.num{text-align:right}
+  .verdict{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-weight:500}
+  .dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%}
+  .verdict.ok{color:var(--ok)} .verdict.ok .dot{background:var(--ok)}
+  .verdict.ko{color:var(--ko)} .verdict.ko .dot{background:var(--ko)}
+  tr.fail td:first-child{box-shadow:inset 3px 0 0 var(--ko)}
+
+  /* ---- démos sur contexte site ---- */
+  .demo-note{font-family:var(--utile);font-size:.8rem;color:var(--texte-2);letter-spacing:.04em;text-transform:uppercase;font-weight:700}
+  .demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(214px,1fr));gap:14px}
+  .demo{background:#FFFFFF;border:1px solid #DCD9D1;padding:20px 18px;display:flex;flex-direction:column;gap:13px;align-items:flex-start}
+  .demo .lbl{font-family:var(--utile);font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5B6462}
+  .btn{
+    font-family:var(--utile);font-size:.95rem;font-weight:500;letter-spacing:.03em;
+    padding:11px 26px;border:0;border-radius:300px;cursor:pointer;
+  }
+  .btn-actuel{background:#D4967D;color:#FFFFFF}
+  .btn-opt1{background:#D4967D;color:#303636}
+  .btn-opt2{background:#995033;color:#FFFFFF}
+  .btn:focus-visible{outline:2px solid #303636;outline-offset:3px}
+  .ratio{font-family:var(--utile);font-size:.84rem;font-variant-numeric:tabular-nums;font-weight:700}
+  .ratio.ko{color:#A32E2E} .ratio.ok{color:#3D6B52}
+  .demo .cmt{font-size:.88rem;color:#5B6462;line-height:1.4}
+  .recommande{position:relative}
+  .recommande::after{
+    content:"Retenu";position:absolute;top:-1px;right:-1px;
+    background:#3D6B52;color:#fff;font-family:var(--utile);font-size:.68rem;
+    font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;
+  }
+
+  /* ---- spécimen typo ---- */
+  .specimen{background:var(--surface);border:1px solid var(--filet-leger);padding:26px 24px;display:flex;flex-direction:column;gap:20px}
+  .spec-row{display:flex;flex-direction:column;gap:5px;padding-bottom:18px;border-bottom:1px solid var(--filet-leger)}
+  .spec-row:last-child{border-bottom:0;padding-bottom:0}
+  .spec-meta{font-family:var(--utile);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--texte-2);font-variant-numeric:tabular-nums}
+  .ex-h1{font-family:var(--titre);font-size:clamp(2.4rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em}
+  .ex-h2{font-family:var(--titre);font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.2;letter-spacing:-.02em}
+  .ex-h3{font-family:var(--titre);font-size:2.2rem;line-height:1.2;letter-spacing:-.02em}
+  .ex-h4{font-family:var(--titre);font-size:1.6rem;line-height:1.2;letter-spacing:-.02em}
+  .ex-corps{font-family:var(--corps);font-size:1rem;line-height:1.5;max-width:var(--mesure)}
+  .ex-utile{font-family:var(--utile);font-size:1rem;font-variant-numeric:tabular-nums}
+
+  /* ---- favicon ---- */
+  .fav-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:14px}
+  .fav{background:var(--surface);border:1px solid var(--filet-leger);padding:18px;display:flex;flex-direction:column;gap:14px;position:relative}
+  .fav.retenu{border-color:var(--ok)}
+  .fav.retenu::after{
+    content:"Retenu";position:absolute;top:-1px;right:-1px;
+    background:#3D6B52;color:#fff;font-family:var(--utile);font-size:.68rem;
+    font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;
+  }
+  .fav .lbl{font-family:var(--utile);font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--texte-2)}
+  .fav .cmt{font-size:.88rem;color:var(--texte-2);line-height:1.4}
+  .fav .tailles{display:flex;align-items:flex-end;gap:16px}
+  .fav .taille{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .fav .taille span{font-family:var(--utile);font-size:.68rem;color:var(--texte-2);font-variant-numeric:tabular-nums}
+  .onglet{
+    display:inline-flex;align-items:center;gap:7px;background:#F2F1EC;
+    border:1px solid #DCD9D1;border-bottom:0;padding:7px 13px 8px;
+    font-family:var(--utile);font-size:.78rem;color:#303636;max-width:190px;
+  }
+  .onglet b{font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .onglet svg{flex:0 0 16px;display:block}
+
+  /* ---- règles ---- */
+  .regles{display:flex;flex-direction:column;gap:0;background:var(--surface);border:1px solid var(--filet-leger)}
+  .regle{display:grid;grid-template-columns:38px 1fr;gap:16px;padding:16px 18px;border-bottom:1px solid var(--filet-leger)}
+  .regle:last-child{border-bottom:0}
+  .regle .n{font-family:var(--titre);font-size:1.5rem;color:var(--deco);line-height:1}
+  .regle .t{display:flex;flex-direction:column;gap:4px}
+  .regle b{font-family:var(--corps);font-weight:700}
+  .regle span{color:var(--texte-2);font-size:.95rem}
+
+  /* ---- manques ---- */
+  .manques{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:14px}
+  .manque{border-left:3px solid var(--structure);background:var(--surface);padding:15px 17px;display:flex;flex-direction:column;gap:6px}
+  .manque h3{font-size:1.1rem}
+  .manque p{font-size:.93rem;color:var(--texte-2)}
+
+  footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--filet);font-family:var(--utile);font-size:.84rem;color:var(--texte-2);display:flex;flex-direction:column;gap:5px}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="page">
+
+  <header class="head">
+    <span class="eyebrow">Design system</span>
+    <h1>La Parenthèse Bel-Air</h1>
+    <p>L'identité visuelle réellement en place sur le site, relevée, documentée et corrigée. Tiny house éco-luxe, Bouc-Bel-Air.</p>
+    <div class="source">
+      <span><b>Source</b> laparenthese-provence.com</span>
+      <span><b>Relevé</b> 13 décembre 2026</span>
+      <span><b>Méthode</b> lecture des feuilles de style Squarespace</span>
+      <span><b>Site modifié</b> non</span>
+    </div>
+  </header>
+
+  <section>
+    <div class="sect-head">
+      <span class="eyebrow">01 Palette</span>
+      <h2>Quatre couleurs, déjà justes</h2>
+      <p>Sable, encre, vert profond, terracotta. Le registre est minéral et végétal, cohérent avec le positionnement. L'encre n'est pas un noir mais un gris-vert à 20 % de luminosité, et le vert est légèrement cyané, ce qui l'éloigne du vert sapin banal. Ces choix sont conservés.</p>
+    </div>
+    <div class="swatches">
+      <div class="sw">
+        <div class="chip" style="background:#E5E3DC"></div>
+        <div class="body">
+          <span class="nom">Sable</span>
+          <span class="val">#E5E3DC</span>
+          <span class="val">hsl 46.67 · 14.75% · 88.04%</span>
+          <span class="role">Fond de page. Porte l'encre à 9,58:1.</span>
+        </div>
+      </div>
+      <div class="sw">
+        <div class="chip" style="background:#303636"></div>
+        <div class="body">
+          <span class="nom">Encre</span>
+          <span class="val">#303636</span>
+          <span class="val">hsl 180 · 5.88% · 20%</span>
+          <span class="role">Tout le texte courant.</span>
+        </div>
+      </div>
+      <div class="sw">
+        <div class="chip" style="background:#495A58"></div>
+        <div class="body">
+          <span class="nom">Vert profond</span>
+          <span class="val">#495A58</span>
+          <span class="val">hsl 172.94 · 10.43% · 31.96%</span>
+          <span class="role">Couleur de structure. Sections, pieds de page, filets. Pas un second accent.</span>
+        </div>
+      </div>
+      <div class="sw restreint">
+        <div class="chip" style="background:#D4967D"></div>
+        <div class="body">
+          <span class="nom">Terracotta</span>
+          <span class="val">#D4967D</span>
+          <span class="val">hsl 17.24 · 50.29% · 66.08%</span>
+          <span class="role">Décoratif uniquement. Ne porte jamais de texte.</span>
+        </div>
+      </div>
+      <div class="sw">
+        <div class="chip" style="background:#995033"></div>
+        <div class="body">
+          <span class="nom">Terracotta profond</span>
+          <span class="val">#995033</span>
+          <span class="val">hsl 17.24 · 50.29% · 40%</span>
+          <span class="role">Ajout. Liens, libellés, fonds de boutons. Conforme sur blanc et sur sable.</span>
+        </div>
+      </div>
+      <div class="sw">
+        <div class="chip" style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #DCD9D1"></div>
+        <div class="body">
+          <span class="nom">Blanc</span>
+          <span class="val">#FFFFFF</span>
+          <span class="val">hsl 0 · 0% · 100%</span>
+          <span class="role">Surfaces, cartes, blocs de contenu.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sect-head">
+      <span class="eyebrow">02 Audit de contraste</span>
+      <h2>Trois échecs, tous sur la même couleur</h2>
+      <p>Le terracotta clair sert de couleur de texte et de fond de bouton alors que sa luminosité à 66 % ne le permet pas. Conséquence concrète : le libellé du bouton « Réserver » est à la limite du lisible, et c'est ce bouton qui porte l'objectif de 20 à 30 % de réservations en direct.</p>
+    </div>
+    <div class="tw">
+      <table>
+        <caption>Mesures WCAG 2.1 · seuil 4,5:1 en texte normal, 3:1 en grand texte et éléments d'interface</caption>
+        <thead>
+          <tr><th scope="col">Combinaison en place</th><th scope="col" class="num">Contraste</th><th scope="col" class="num">Requis</th><th scope="col">Verdict</th></tr>
+        </thead>
+        <tbody>
+          <tr class="fail"><td>Texte blanc sur bouton terracotta</td><td class="num">2,48:1</td><td class="num">4,5:1</td><td><span class="verdict ko"><span class="dot"></span>Échec</span></td></tr>
+          <tr class="fail"><td>Lien terracotta sur blanc</td><td class="num">2,48:1</td><td class="num">4,5:1</td><td><span class="verdict ko"><span class="dot"></span>Échec</span></td></tr>
+          <tr class="fail"><td>Terracotta sur sable</td><td class="num">1,93:1</td><td class="num">3:1</td><td><span class="verdict ko"><span class="dot"></span>Échec</span></td></tr>
+          <tr><td>Encre sur blanc</td><td class="num">12,31:1</td><td class="num">4,5:1</td><td><span class="verdict ok"><span class="dot"></span>Conforme</span></td></tr>
+          <tr><td>Encre sur sable</td><td class="num">9,58:1</td><td class="num">4,5:1</td><td><span class="verdict ok"><span class="dot"></span>Conforme</span></td></tr>
+          <tr><td>Blanc sur vert profond</td><td class="num">7,27:1</td><td class="num">4,5:1</td><td><span class="verdict ok"><span class="dot"></span>Conforme</span></td></tr>
+          <tr><td>Vert profond sur sable</td><td class="num">5,66:1</td><td class="num">4,5:1</td><td><span class="verdict ok"><span class="dot"></span>Conforme</span></td></tr>
+          <tr><td>Encre sur bouton terracotta</td><td class="num">4,96:1</td><td class="num">4,5:1</td><td><span class="verdict ok"><span class="dot"></span>Conforme</span></td></tr>
+          <tr><td>Terracotta profond sur blanc <em>(ajout)</em></td><td class="num">5,92:1</td><td class="num">4,5:1</td><td><span class="verdict ok"><span class="dot"></span>Conforme</span></td></tr>
+          <tr><td>Terracotta profond sur sable <em>(ajout)</em></td><td class="num">4,61:1</td><td class="num">4,5:1</td><td><span class="verdict ok"><span class="dot"></span>Conforme</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sect-head">
+      <span class="eyebrow">03 Correction</span>
+      <h2>Le bouton de réservation</h2>
+      <p>La teinte ne change pas, on la décline. Même teinte 17,24, même saturation 50,29 %, luminosité abaissée de 66 % à 40 %. Les trois états sont rendus ici sur fond blanc, comme sur le site. <b>Décision du 13 décembre 2026 : option 2</b>, à appliquer sur le site perso.</p>
+    </div>
+    <span class="demo-note">Contexte site, fond blanc</span>
+    <div class="demos">
+      <div class="demo">
+        <span class="lbl">En place</span>
+        <button type="button" class="btn btn-actuel">Réserver</button>
+        <span class="ratio ko">2,48:1 · échec</span>
+        <span class="cmt">Fond #D4967D, libellé blanc. Disparaît en plein soleil sur téléphone.</span>
+      </div>
+      <div class="demo">
+        <span class="lbl">Option 1 · écartée</span>
+        <button type="button" class="btn btn-opt1">Réserver</button>
+        <span class="ratio ok">4,96:1 · conforme</span>
+        <span class="cmt">Même fond, libellé passé en encre. L'allure du site ne bouge quasiment pas.</span>
+      </div>
+      <div class="demo recommande">
+        <span class="lbl">Option 2</span>
+        <button type="button" class="btn btn-opt2">Réserver</button>
+        <span class="ratio ok">5,92:1 · conforme</span>
+        <span class="cmt">Fond #995033, libellé blanc. Plus affirmé, tranche mieux sur le sable, sert le positionnement éco-luxe.</span>
+        <span class="cmt"><b>Application :</b> Conception, puis Couleurs, remplacer l'accent du thème par #995033. Côté Philippe, en plein écran.</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sect-head">
+      <span class="eyebrow">04 Typographie</span>
+      <h2>Deux serifs qui ne se concurrencent pas</h2>
+      <p>Marcellus est une capitale romaine, PT Serif une transitionnelle robuste. L'échelle ci-dessous est celle du site, en multiplicateurs d'une base de 16 px. Ce sont les multiplicateurs qui font foi : Squarespace applique par-dessus un facteur fluide d'environ 1,26 en desktop large, c'est pourquoi le H1 mesuré sort à 81 px et non 64.</p>
+    </div>
+    <div class="specimen">
+      <div class="spec-row">
+        <span class="spec-meta">H1 · Marcellus 400 · ×4 = 64 px · interligne 1,2 · approche -.02em</span>
+        <span class="ex-h1">Une parenthèse sous les chênes</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-meta">H2 · Marcellus 400 · ×2,8 = 44,8 px</span>
+        <span class="ex-h2">Tiny house éco-luxe en Provence</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-meta">H3 · Marcellus 400 · ×2,2 = 35,2 px</span>
+        <span class="ex-h3">Séjour et massage</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-meta">H4 · Marcellus 400 · ×1,6 = 25,6 px</span>
+        <span class="ex-h4">Le bain nordique</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-meta">Corps · PT Serif 400 · ×1 = 16 px · interligne 1,5 · mesure 65 caractères</span>
+        <p class="ex-corps">À quinze minutes d'Aix-en-Provence, la tiny house est posée sur un terrain planté de chênes centenaires. Le lit fait 160 × 200, le bain nordique chauffe en deux heures, et le silence est le seul équipement qu'on ne peut pas installer.</p>
+      </div>
+      <div class="spec-row">
+        <span class="spec-meta">Utilitaire · Alegreya Sans 400 · chiffres tabulaires · ajout recommandé</span>
+        <span class="ex-utile">2 nuits 178,00 € · 3 nuits 249,00 € · 7 nuits 525,00 € · taxe de séjour 1,10 €/nuit</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sect-head">
+      <span class="eyebrow">05 Manques</span>
+      <h2>Ce que le système n'a pas</h2>
+    </div>
+    <div class="manques">
+      <div class="manque">
+        <h3>Favicon par défaut</h3>
+        <p>Le site sert encore l'icône générique de Squarespace. Un onglet sans marque, sur un positionnement éco-luxe, est une incohérence gratuite et gratuite à corriger. <b>Traité en section 06</b>, reste à téléverser.</p>
+      </div>
+      <div class="manque">
+        <h3>Aucune police utilitaire</h3>
+        <p>Marcellus et PT Serif ne savent pas aligner des chiffres en colonnes. Les grilles tarifaires et les devis en ont besoin. Alegreya Sans est proposée, humaniste et faite pour accompagner un serif de texte.</p>
+      </div>
+      <div class="manque">
+        <h3>Aucune couleur sémantique</h3>
+        <p>Rien pour dire disponible ou complet dans un calendrier, validé ou en attente dans un devis. Ajoutées hors du registre du terracotta pour éviter toute confusion : #3D6B52 et #A32E2E.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sect-head">
+      <span class="eyebrow">06 Favicon</span>
+      <h2>La parenthèse comme marque</h2>
+      <p>Le nom de la maison est déjà un signe. Deux parenthèses se lisent à 16 px là où une tiny house stylisée devient une tache, et là où des initiales ressembleraient à celles de n'importe qui. Le signe est rendu ci-dessous aux trois tailles qui comptent, puis dans un onglet de navigateur.</p>
+    </div>
+    <div class="fav-grid">
+      <div class="fav retenu">
+        <span class="lbl">Encre et terracotta</span>
+        <div class="tailles">
+          <div class="taille"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect width="64" height="64" fill="#303636"/><g fill="none" stroke="#D4967D" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>64 px</span></div>
+          <div class="taille"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" fill="#303636"/><g fill="none" stroke="#D4967D" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>32 px</span></div>
+          <div class="taille"><svg viewBox="0 0 64 64" width="16" height="16" aria-hidden="true"><rect width="64" height="64" fill="#303636"/><g fill="none" stroke="#D4967D" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>16 px</span></div>
+        </div>
+        <div class="onglet"><svg viewBox="0 0 64 64" width="16" height="16" aria-hidden="true"><rect width="64" height="64" fill="#303636"/><g fill="none" stroke="#D4967D" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><b>La Parenthèse Bel-Air</b></div>
+        <span class="cmt">Trait #D4967D sur fond #303636. Contraste 4,96:1. Fond sombre, il se détache de la barre d'onglets qui est presque toujours claire.</span>
+      </div>
+      <div class="fav">
+        <span class="lbl">Sable et terracotta profond</span>
+        <div class="tailles">
+          <div class="taille"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect width="64" height="64" fill="#E5E3DC"/><g fill="none" stroke="#995033" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>64 px</span></div>
+          <div class="taille"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" fill="#E5E3DC"/><g fill="none" stroke="#995033" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>32 px</span></div>
+          <div class="taille"><svg viewBox="0 0 64 64" width="16" height="16" aria-hidden="true"><rect width="64" height="64" fill="#E5E3DC"/><g fill="none" stroke="#995033" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>16 px</span></div>
+        </div>
+        <div class="onglet"><svg viewBox="0 0 64 64" width="16" height="16" aria-hidden="true"><rect width="64" height="64" fill="#E5E3DC"/><g fill="none" stroke="#995033" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><b>La Parenthèse Bel-Air</b></div>
+        <span class="cmt">Trait #995033 sur fond #E5E3DC. Contraste 4,61:1. Plus discret, se fond dans une barre d'onglets claire.</span>
+      </div>
+      <div class="fav">
+        <span class="lbl">Terracotta profond et sable</span>
+        <div class="tailles">
+          <div class="taille"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect width="64" height="64" fill="#995033"/><g fill="none" stroke="#E5E3DC" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>64 px</span></div>
+          <div class="taille"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" fill="#995033"/><g fill="none" stroke="#E5E3DC" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>32 px</span></div>
+          <div class="taille"><svg viewBox="0 0 64 64" width="16" height="16" aria-hidden="true"><rect width="64" height="64" fill="#995033"/><g fill="none" stroke="#E5E3DC" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><span>16 px</span></div>
+        </div>
+        <div class="onglet"><svg viewBox="0 0 64 64" width="16" height="16" aria-hidden="true"><rect width="64" height="64" fill="#995033"/><g fill="none" stroke="#E5E3DC" stroke-width="7.5" stroke-linecap="round"><path d="M25 12 Q14 32 25 52"/><path d="M39 12 Q50 32 39 52"/></g></svg><b>La Parenthèse Bel-Air</b></div>
+        <span class="cmt">Trait #E5E3DC sur fond #995033. Contraste 4,61:1. Le plus chaud et le plus visible, mais il consomme l'accent sur une surface minuscule.</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sect-head">
+      <span class="eyebrow">07 Règles d'usage</span>
+      <h2>Cinq règles qui tiennent le système</h2>
+    </div>
+    <div class="regles">
+      <div class="regle"><span class="n">1</span><span class="t"><b>Le terracotta clair ne porte jamais de texte.</b><span>C'est la règle qui règle à elle seule les trois échecs de contraste.</span></span></div>
+      <div class="regle"><span class="n">2</span><span class="t"><b>Angles vifs partout, pilule pour les boutons seulement.</b><span>Le rayon 0 du site est une position, pas un oubli. Ne pas arrondir les cartes ni les images.</span></span></div>
+      <div class="regle"><span class="n">3</span><span class="t"><b>Deux serifs, pas trois polices de texte.</b><span>Marcellus aux titres, PT Serif au corps. Alegreya Sans ne sort que pour les chiffres et les libellés.</span></span></div>
+      <div class="regle"><span class="n">4</span><span class="t"><b>Largeur de lecture 65 caractères.</b><span>Le livret et les devis se lisent sur téléphone. Une ligne pleine largeur ne se lit pas.</span></span></div>
+      <div class="regle"><span class="n">5</span><span class="t"><b>Un seul accent chaud.</b><span>Le vert profond est la couleur de structure, pas un second accent.</span></span></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Extrait du site live le 13 décembre 2026 par lecture publique des feuilles de style. Aucune modification n'a été apportée au site.</span>
+    <span>Fichiers : <b>livrables/sites-web/2026-12-13_design-system/</b> · tokens.css, design-system.md, README.md</span>
+    <span>Décision du 13 décembre 2026 : bouton principal en option 2, cible d'application le site perso Squarespace.</span>
+    <span>L'application se fait dans l'éditeur, Conception puis Couleurs, côté Philippe en plein écran.</span>
+  </footer>
+
+</div>

@@ -1,0 +1,76 @@
+/* ============================================================
+   La Parenthèse Bel-Air, jetons de design
+   Extraits du site live laparenthese-provence.com le 13/12/2026
+   puis corrigés pour l'accessibilité.
+
+   À utiliser dans tous les livrables HTML (livret, devis, fiches).
+   Pour Squarespace, voir README.md, l'injection se fait côté
+   Philippe dans l'éditeur, pas par Claude.
+   ============================================================ */
+
+:root{
+  /* ---- Couleurs de marque, relevées sur le site ---- */
+  --sable:        #E5E3DC;  /* hsl(46.67, 14.75%, 88.04%) lightAccent */
+  --blanc:        #FFFFFF;
+  --encre:        #303636;  /* hsl(180, 5.88%, 20%)       black       */
+  --vert-profond: #495A58;  /* hsl(172.94, 10.43%, 31.96%) darkAccent */
+  --terracotta:   #D4967D;  /* hsl(17.24, 50.29%, 66.08%)  accent     */
+
+  /* ---- Correction accessibilité, même teinte, plus sombre ----
+     --terracotta ne passe AUCUN seuil WCAG en texte (2,48:1 sur
+     blanc). Elle reste décorative. Tout ce qui est texte, lien
+     ou libellé de bouton utilise la variante profonde.          */
+  --terracotta-profond: #995033;  /* 5,92:1 sur blanc, 4,61:1 sur sable */
+  --terracotta-survol:  #7B4029;  /* état survol / focus               */
+
+  /* ---- Neutres dérivés de l'encre, pas des gris purs ---- */
+  --encre-doux:   #5B6462;
+  --filet:        #C9C6BD;
+  --filet-leger:  #DEDBD3;
+
+  /* ---- Couleurs sémantiques, distinctes de l'accent ---- */
+  --valide:       #3D6B52;
+  --alerte:       #A32E2E;
+
+  /* ---- Rôles ---- */
+  --fond:            var(--sable);
+  --surface:         var(--blanc);
+  --texte:           var(--encre);
+  --texte-secondaire:var(--encre-doux);
+  --lien:            var(--terracotta-profond);
+
+  /* ---- Bouton principal, decision du 13 decembre 2026 (option 2) ----
+     Fond terracotta profond, libelle blanc, 5,92:1. Applique au site
+     perso Squarespace. Ne pas revenir au fond clair avec texte blanc. */
+  --bouton-fond:        var(--terracotta-profond);
+  --bouton-texte:      #FFFFFF;
+  --bouton-fond-survol: var(--terracotta-survol);
+
+  /* ---- Typographie, échelle relevée sur le site ----
+     Multiplicateurs Squarespace de --base-font-size: 16px      */
+  --police-titre:   "Marcellus", Georgia, "Times New Roman", serif;
+  --police-corps:   "PT Serif", Georgia, "Times New Roman", serif;
+  --police-utile:   "Alegreya Sans", -apple-system, Segoe UI, sans-serif;
+
+  --t-h1: 4rem;     /* 64px, rendu ~81px sur le site (facteur fluide) */
+  --t-h2: 2.8rem;   /* 44,8px */
+  --t-h3: 2.2rem;   /* 35,2px */
+  --t-h4: 1.6rem;   /* 25,6px */
+  --t-grand: 1.4rem;
+  --t-corps: 1rem;  /* 16px */
+  --t-petit: .9rem;
+
+  --interligne-titre: 1.2;
+  --interligne-corps: 1.5;
+  --approche-titre: -.02em;
+  --graisse-titre: 400;
+
+  /* ---- Espacement, unité de base 4px ---- */
+  --e1: 4px;  --e2: 8px;  --e3: 12px; --e4: 16px;
+  --e6: 24px; --e8: 32px; --e12: 48px; --e16: 64px;
+
+  /* ---- Rayons ---- */
+  --rayon-bloc: 0;      /* le site est à angles vifs, on s'y tient */
+  --rayon-pilule: 300px;/* boutons uniquement */
+  --mesure: 65ch;       /* largeur de lecture confortable */
+}
