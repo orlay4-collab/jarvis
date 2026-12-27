@@ -26,12 +26,24 @@ Les libellés de GitHub bougent au fil des mises à jour. Si les mots exacts dif
 
 Dans le terminal, à la racine du workspace.
 
+Le `.gitignore` révisé a été commité depuis une session cloud, sur la branche
+de travail `claude/gallant-ritchie-55jopt`, pas sur `main`. Un simple
+`git pull` ne le ramène donc pas, il faut fusionner cette branche.
+
 ```bash
 cd ~/jarvis    # adapter au chemin réel du workspace
-git pull
+git fetch origin
+git merge origin/claude/gallant-ritchie-55jopt
 ```
 
-Le `.gitignore` modifié arrive avec ce `git pull`.
+Vérifier que c'est bien arrivé :
+
+```bash
+tail -15 .gitignore
+```
+
+Les dernières lignes doivent mentionner `context/prive/` et non plus
+`context/` seul.
 
 ---
 
