@@ -1,5 +1,12 @@
 # Relevé du comp set sur les nuits des fêtes
 
+> **✅ RELEVÉ EFFECTUÉ LE 27 DÉCEMBRE 2026. Résultats dans [`resultat-2026-12-27.md`](resultat-2026-12-27.md).**
+>
+> **Verdict : cas A.** Les deux love rooms avec équipement bien-être sont complètes sur les deux nuits, le Moulin Rouge est resté libre à 253 € et 607 €, La Parenthèse est restée invendue à 121 € et 161 €.
+>
+> ⚠️ **L'URL de La Suite Miroir donnée dans le protocole ci-dessous est fausse**, la bonne se termine par `-avec-jacuzzi.fr.html`.
+
+
 **23 décembre 2026.** Donnée périssable : lisible jusqu'au 1er janvier 2027, muette ensuite.
 
 ---

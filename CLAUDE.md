@@ -14,11 +14,11 @@ Ce workspace est le Jarvis personnel de Philippe. Il a été créé avec le Jarv
 
 ## Who I Am
 
-Je m'appelle Philippe et je vis à Bouc-Bel-Air, dans les Bouches-du-Rhône, à 15 minutes d'Aix-en-Provence et 20 minutes de Marseille. Mon activité est double : je suis chauffeur de petit engin de collecte à la Métropole Aix-Marseille-Provence, avec des missions récurrentes essentiellement le matin, et j'exploite en parallèle une tiny house éco-luxe installée sur mon terrain sous des chênes centenaires, en service depuis le 11 janvier 2026. Je la loue à des couples en quête de slow tourisme et à des travailleurs nomades, via Airbnb, Booking, Vrbo, GreenGo et mon site direct, avec des forfaits séjour plus massage en partenariat avec mon épouse Nadia qui tient un institut spa.
+Je m'appelle Philippe et je vis à Bouc-Bel-Air, dans les Bouches-du-Rhône, à 15 minutes d'Aix-en-Provence et 20 minutes de Marseille. Mon activité est double : je suis chauffeur de petit engin de collecte à la Métropole Aix-Marseille-Provence, avec des missions récurrentes essentiellement le matin et une promotion au grade d'agent de maîtrise obtenue en décembre 2026, et j'exploite en parallèle une tiny house éco-luxe installée sur mon terrain sous des chênes centenaires, en service depuis le 11 janvier 2026. Je la loue à des couples en quête de slow tourisme et à des travailleurs nomades, via Airbnb, Booking, Vrbo, GreenGo et mon site direct, avec des forfaits séjour plus massage en partenariat avec mon épouse Nadia qui tient un institut spa.
 
 Mes objectifs prioritaires actuels sont d'atteindre 15 000 € de chiffre d'affaires, de porter mes réservations en direct à 20-30 % du total et d'augmenter mon ADR, aujourd'hui très en dessous du marché malgré une occupation quasi pleine.
 
-À long terme, je veux affirmer un positionnement éco-luxe différenciant face à la concurrence directe, vérifier par le calcul si une deuxième tiny house serait réellement rentable, et je m'attends à une évolution de statut dans mon emploi salarié sans que rien ne soit encore décidé.
+À long terme, je veux affirmer un positionnement éco-luxe différenciant face à la concurrence directe, vérifier par le calcul si une deuxième tiny house serait réellement rentable, et obtenir une affectation qui corresponde à mon nouveau grade d'agent de maîtrise, promotion acquise en décembre 2026, poste encore à pourvoir.
 
 Le domaine où j'ai besoin du plus d'aide en ce moment : la stratégie tarifaire et le pilotage de la rentabilité, puis l'acquisition directe et le SEO de mon site.
 

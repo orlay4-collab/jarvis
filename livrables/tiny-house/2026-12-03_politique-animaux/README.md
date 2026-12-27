@@ -1,5 +1,18 @@
 # Politique animaux : textes à publier
 
+> # ⛔ NE PAS PUBLIER CES TEXTES
+>
+> **Décision de Philippe du 27 décembre 2026 : les animaux ne sont pas acceptés à La Parenthèse. Dossier clos.**
+>
+> Les textes de ce dossier écrivent l'inverse, ils organisent l'accueil des chiens. Ils sont conservés comme trace du raisonnement, **ils ne doivent plus servir à rien d'autre**.
+>
+> **Motif décisif du refus :** aucune clôture ne sépare la tiny house du passage des clientes de l'institut de Nadia, seulement des haies. S'y ajoutent Pépette, la poule blanche, et Arlo, le chat Bengal, qui vivent en liberté dans le jardin.
+>
+> **Ce qui reste à faire, et c'est tout :** écrire le refus **en prose**, pas seulement dans la case à cocher, à l'identique sur Airbnb, Booking, Vrbo, GreenGo et le site. Une IA lit les phrases et ignore les blocs d'attributs, c'est le constat du 6 décembre 2026.
+>
+> Voir la section animaux de `context/CONTEXT.md` pour la décision complète.
+
+
 **Créé le 3 décembre 2026.** Clôt la décision prise le 25 novembre 2026 au soir, restée non publiée depuis.
 
 ## Objectif
