@@ -1,5 +1,16 @@
 # Design system, La Parenthèse Bel-Air
 
+> ## ⚠️ UNE SEULE COULEUR DE CE DOSSIER EST PÉRIMÉE, DEPUIS LE 27 DÉCEMBRE 2026
+>
+> Le logo de la marque a été remis le 27 décembre 2026.
+>
+> **Le vert profond `#495A58` est remplacé par le vert chêne `#1B3A26`**, celui du logo. `#495A58` n'était pas un choix de marque, c'était la valeur `darkAccent` livrée par le thème Squarespace.
+>
+> **Tout le reste de ce dossier reste en vigueur :** le terracotta `#D4967D` et `#995033`, la décision du 13 décembre sur le bouton principal, la typographie, l'échelle et les espacements. La proposition de retirer le terracotta, faite le 27 décembre au matin, a été écartée par Philippe le jour même.
+>
+> **Référence en vigueur : `livrables/sites-web/2026-12-27_identite-marque/`**, qui ajoute le logo, le vert chêne, la règle du bronze et un thème sombre.
+
+
 Projet du 13 décembre 2026.
 
 ## Ce que contient ce dossier

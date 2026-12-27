@@ -1,0 +1,148 @@
+/* ============================================================
+   La Parenthèse Bel-Air, jetons de design, version 2
+   27 décembre 2026
+
+   Le vert vient du logo, mesuré sur la maquette.
+   Le terracotta vient du site et reste l'accent de la marque,
+   décision de Philippe du 27 décembre 2026.
+   Le bronze du logo est documenté mais NE S'UTILISE PAS en
+   interface : voir la règle 1 de charte-marque.md.
+
+   Remplace livrables/sites-web/2026-12-13_design-system/tokens.css
+   Les anciens noms restent en alias tout en bas.
+   ============================================================ */
+
+:root{
+
+  /* ---- Couleurs du logo ---- */
+  --vert-chene:        #1B3A26;  /* principale. 12,50:1 sur blanc, AAA */
+  --vert-chene-clair:  #2E5940;  /* survol, états actifs. 8,02:1, AAA  */
+  --vert-chene-sombre: #14311F;  /* grands aplats, pied de page        */
+  --creme:             #F5F2EB;  /* fond principal, le papier du logo  */
+
+  /* ---- Couleur du logo, HORS INTERFACE ----
+     Le bronze ne sert qu'au logo. Ne l'utilisez dans aucun
+     bouton, filet, titre ou fond. Il est ici pour être
+     documenté, pas pour être employé.
+     Jamais au contact du terracotta : un neutre entre les deux. */
+  --bronze:            #8A6D3B;
+  --bronze-clair:      #B08D4F;
+
+  /* ---- Couleurs du site, conservées ---- */
+  --terracotta:        #D4967D;  /* DÉCORATIF STRICT. 2,48:1, aucun texte */
+  --terracotta-profond:#995033;  /* texte, liens, bouton. 5,92:1 sur blanc */
+  --terracotta-survol: #7B4029;  /* survol et focus. 8,05:1               */
+  --sable:             #E5E3DC;  /* fond secondaire                       */
+  --encre:             #303636;  /* texte courant long. 12,31:1           */
+  --blanc:             #FFFFFF;
+
+  /* ---- Neutres dérivés ---- */
+  --encre-douce:   #5B6462;  /* texte secondaire. 6,10:1 sur blanc */
+  --filet:         #C9C6BD;
+  --filet-leger:   #DEDBD3;
+
+  /* ---- Sémantiques, tenues à distance de l'accent ---- */
+  --valide:        #3D6B52;  /* 6,13:1 sur blanc */
+  --alerte:        #A32E2E;  /* 7,03:1 sur blanc */
+
+  /* ---- Rôles ---- */
+  --fond:             var(--creme);
+  --fond-secondaire:  var(--sable);
+  --surface:          var(--blanc);
+  --texte:            var(--encre);
+  --texte-secondaire: var(--encre-douce);
+  --titre:            var(--vert-chene);
+  --lien:             var(--terracotta-profond);
+  --lien-survol:      var(--terracotta-survol);
+
+  /* ---- Bouton principal ----
+     Décision du 13 décembre 2026, confirmée le 27 décembre.
+     Fond terracotta profond, libellé blanc, 5,92:1.
+     Ne pas revenir au fond #D4967D avec texte blanc : 2,48:1. */
+  --bouton-fond:        var(--terracotta-profond);
+  --bouton-texte:       var(--blanc);
+  --bouton-fond-survol: var(--terracotta-survol);
+
+  /* Bouton secondaire : contour vert chêne, libellé vert chêne */
+  --bouton2-fond:    transparent;
+  --bouton2-texte:   var(--vert-chene);
+  --bouton2-contour: var(--vert-chene);
+
+  /* ---- Typographie, inchangée depuis le 13 décembre 2026 ---- */
+  --police-titre: "Marcellus", Georgia, "Times New Roman", serif;
+  --police-corps: "PT Serif", Georgia, "Times New Roman", serif;
+  --police-utile: "Alegreya Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --t-h1: 4rem;     --t-h2: 2.8rem;  --t-h3: 2.2rem;
+  --t-h4: 1.6rem;   --t-grand: 1.4rem;
+  --t-corps: 1rem;  --t-petit: .9rem;
+
+  --interligne-titre: 1.2;
+  --interligne-corps: 1.5;
+  --approche-titre: -.02em;
+  --graisse-titre: 400;
+
+  /* ---- Espacement, unité 4px ---- */
+  --e1: 4px;  --e2: 8px;  --e3: 12px; --e4: 16px;
+  --e6: 24px; --e8: 32px; --e12: 48px; --e16: 64px;
+
+  /* ---- Géométrie ---- */
+  --rayon-bloc: 0;       /* angles vifs, comme le site */
+  --rayon-pilule: 300px; /* boutons uniquement */
+  --mesure: 65ch;
+}
+
+/* ============================================================
+   Thème sombre, pour les livrables HTML qui le proposent.
+   ============================================================ */
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --fond:             #14211A;
+    --fond-secondaire:  #1B2E22;
+    --surface:          #1E3027;
+    --texte:            #E8E4DA;  /* 13,10:1 */
+    --texte-secondaire: #AFBCB2;  /*  8,44:1 */
+    --titre:            #A9CDB4;  /*  9,57:1 */
+    --lien:             #E8B79E;  /*  9,27:1 */
+    --lien-survol:      #F0CDB9;
+    --filet:            #35493C;
+    --bouton-fond:      #E0A98F;
+    --bouton-texte:     #14211A;  /*  8,11:1 */
+    --bouton-fond-survol:#EFC2AA;
+    --bouton2-texte:    #A9CDB4;
+    --bouton2-contour:  #A9CDB4;
+    --valide:           #7FB295;  /*  6,90:1 */
+    --alerte:           #E4918E;  /*  6,92:1 */
+  }
+}
+
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --fond:             #14211A;
+  --fond-secondaire:  #1B2E22;
+  --surface:          #1E3027;
+  --texte:            #E8E4DA;
+  --texte-secondaire: #AFBCB2;
+  --titre:            #A9CDB4;
+  --lien:             #E8B79E;
+  --lien-survol:      #F0CDB9;
+  --filet:            #35493C;
+  --bouton-fond:      #E0A98F;
+  --bouton-texte:     #14211A;
+  --bouton-fond-survol:#EFC2AA;
+  --bouton2-texte:    #A9CDB4;
+  --bouton2-contour:  #A9CDB4;
+  --valide:           #7FB295;
+  --alerte:           #E4918E;
+}
+
+/* ============================================================
+   ALIAS DE COMPATIBILITÉ, version 1 du 13 décembre 2026.
+   Pour que les livrables déjà produits ne cassent pas.
+   N'utilisez aucun de ces noms dans un nouveau fichier.
+   ============================================================ */
+:root{
+  --vert-profond: var(--vert-chene);  /* était #495A58 */
+  --encre-doux:   var(--encre-douce);
+}
