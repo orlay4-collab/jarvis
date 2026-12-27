@@ -70,6 +70,15 @@ temp/
 *.bak
 
 # =====================================================================
-# Données personnelles et professionnelles (CA, analyses, codes d'accès)
+# Données personnelles : ce qui ne part JAMAIS sur Git, même en dépôt privé
 # =====================================================================
-context/
+# Codes d'accès, identifiants, relevés bancaires, pièces d'identité.
+context/prive/
+
+# Documents bruts déposés dans import/ : volumineux, souvent sensibles.
+# Les analyses qui en sont tirées, elles, sont versionnées.
+context/import/*
+!context/import/analyses/
+
+# Le reste de context/ (CONTEXT.md, HISTORY.md, analyses) est versionné,
+# pour que Claude retrouve le contexte en session cloud.
